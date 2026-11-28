@@ -1,0 +1,79 @@
+{
+  "id": 9895095177,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"19.06583,47.50972,19.06583,47.50972",
+    "geom:latitude":47.50972,
+    "geom:longitude":19.06583,
+    "gn:population":38504,
+    "iso:country":"HU",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 12059772 (Budapest VI.): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/12059772"
+        },
+        {
+            "citation":"GeoNames division 12059772 (Budapest VI.): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/12059772"
+        },
+        {
+            "citation":"GeoNames division 12059772 (Budapest VI.): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12059772"
+        },
+        {
+            "citation":"GeoNames division 12059772 (Budapest VI.): a level 2 division under GeoNames division 3054638 (Budapest).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12059772"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Budapest VI."
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633237,
+        85684881,
+        102191581,
+        404227489
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":12059772
+    },
+    "wof:country":"HU",
+    "wof:geomhash":"e864cee07cae932b129a366fd71f5557",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633237,
+            "county_id":9895095177,
+            "macroregion_id":404227489,
+            "region_id":85684881
+        }
+    ],
+    "wof:id":9895095177,
+    "wof:lastmodified":1795896537,
+    "wof:name":"Budapest VI.",
+    "wof:parent_id":85684881,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-hu",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    19.06583,
+    47.50972,
+    19.06583,
+    47.50972
+],
+  "geometry": {"coordinates":[19.06583,47.50972],"type":"Point"}
+}

@@ -1,0 +1,78 @@
+{
+  "id": 9895095107,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"19.16254,47.63365,19.16254,47.63365",
+    "geom:latitude":47.63365,
+    "geom:longitude":19.16254,
+    "iso:country":"HU",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9644352 (Dunakeszi J\u00e1r\u00e1s): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9644352"
+        },
+        {
+            "citation":"GeoNames division 9644352 (Dunakeszi J\u00e1r\u00e1s): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9644352"
+        },
+        {
+            "citation":"GeoNames division 9644352 (Dunakeszi J\u00e1r\u00e1s): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9644352"
+        },
+        {
+            "citation":"GeoNames division 9644352 (Dunakeszi J\u00e1r\u00e1s): a level 2 division under GeoNames division 3046431 (Pest megye).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644352"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Dunakeszi J\u00e1r\u00e1s"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633237,
+        85684899,
+        102191581,
+        404227489
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9644352
+    },
+    "wof:country":"HU",
+    "wof:geomhash":"28a8855d3a7fcb80723efe0385568856",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633237,
+            "county_id":9895095107,
+            "macroregion_id":404227489,
+            "region_id":85684899
+        }
+    ],
+    "wof:id":9895095107,
+    "wof:lastmodified":1795896537,
+    "wof:name":"Dunakeszi J\u00e1r\u00e1s",
+    "wof:parent_id":85684899,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-hu",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    19.16254,
+    47.63365,
+    19.16254,
+    47.63365
+],
+  "geometry": {"coordinates":[19.16254,47.63365],"type":"Point"}
+}

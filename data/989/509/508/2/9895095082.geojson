@@ -1,0 +1,78 @@
+{
+  "id": 9895095082,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"20.46384,48.33694,20.46384,48.33694",
+    "geom:latitude":48.33694,
+    "geom:longitude":20.46384,
+    "iso:country":"HU",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9644326 (Putnoki J\u00e1r\u00e1s): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9644326"
+        },
+        {
+            "citation":"GeoNames division 9644326 (Putnoki J\u00e1r\u00e1s): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9644326"
+        },
+        {
+            "citation":"GeoNames division 9644326 (Putnoki J\u00e1r\u00e1s): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9644326"
+        },
+        {
+            "citation":"GeoNames division 9644326 (Putnoki J\u00e1r\u00e1s): a level 2 division under GeoNames division 722064 (Borsod-Abauj Zemplen county).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644326"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Putnoki J\u00e1r\u00e1s"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633237,
+        85684919,
+        102191581,
+        404227477
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9644326
+    },
+    "wof:country":"HU",
+    "wof:geomhash":"798e34fc52532fa1c43b3b7d3bb53a2e",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633237,
+            "county_id":9895095082,
+            "macroregion_id":404227477,
+            "region_id":85684919
+        }
+    ],
+    "wof:id":9895095082,
+    "wof:lastmodified":1795896537,
+    "wof:name":"Putnoki J\u00e1r\u00e1s",
+    "wof:parent_id":85684919,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-hu",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    20.46384,
+    48.33694,
+    20.46384,
+    48.33694
+],
+  "geometry": {"coordinates":[20.46384,48.33694],"type":"Point"}
+}

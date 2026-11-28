@@ -1,0 +1,78 @@
+{
+  "id": 9895095025,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"19.31742,46.28283,19.31742,46.28283",
+    "geom:latitude":46.28283,
+    "geom:longitude":19.31742,
+    "iso:country":"HU",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9644265 (J\u00e1noshalmai J\u00e1r\u00e1s): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9644265"
+        },
+        {
+            "citation":"GeoNames division 9644265 (J\u00e1noshalmai J\u00e1r\u00e1s): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9644265"
+        },
+        {
+            "citation":"GeoNames division 9644265 (J\u00e1noshalmai J\u00e1r\u00e1s): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9644265"
+        },
+        {
+            "citation":"GeoNames division 9644265 (J\u00e1noshalmai J\u00e1r\u00e1s): a level 2 division under GeoNames division 3055744 (B\u00e1cs-Kiskun county).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644265"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "J\u00e1noshalmai J\u00e1r\u00e1s"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633237,
+        85684859,
+        102191581,
+        404227487
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9644265
+    },
+    "wof:country":"HU",
+    "wof:geomhash":"2974e469de63d5bc11ffc6c5420da39e",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633237,
+            "county_id":9895095025,
+            "macroregion_id":404227487,
+            "region_id":85684859
+        }
+    ],
+    "wof:id":9895095025,
+    "wof:lastmodified":1795896537,
+    "wof:name":"J\u00e1noshalmai J\u00e1r\u00e1s",
+    "wof:parent_id":85684859,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-hu",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    19.31742,
+    46.28283,
+    19.31742,
+    46.28283
+],
+  "geometry": {"coordinates":[19.31742,46.28283],"type":"Point"}
+}

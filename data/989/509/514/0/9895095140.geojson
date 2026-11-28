@@ -1,0 +1,78 @@
+{
+  "id": 9895095140,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"18.41349,47.16531,18.41349,47.16531",
+    "geom:latitude":47.16531,
+    "geom:longitude":18.41349,
+    "iso:country":"HU",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9644767 (Sz\u00e9kesfeh\u00e9rv\u00e1ri J\u00e1r\u00e1s): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9644767"
+        },
+        {
+            "citation":"GeoNames division 9644767 (Sz\u00e9kesfeh\u00e9rv\u00e1ri J\u00e1r\u00e1s): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9644767"
+        },
+        {
+            "citation":"GeoNames division 9644767 (Sz\u00e9kesfeh\u00e9rv\u00e1ri J\u00e1r\u00e1s): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9644767"
+        },
+        {
+            "citation":"GeoNames division 9644767 (Sz\u00e9kesfeh\u00e9rv\u00e1ri J\u00e1r\u00e1s): a level 2 division under GeoNames division 3053028 (Fej\u00e9r megye).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644767"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Sz\u00e9kesfeh\u00e9rv\u00e1ri J\u00e1r\u00e1s"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633237,
+        85684879,
+        102191581,
+        404227479
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9644767
+    },
+    "wof:country":"HU",
+    "wof:geomhash":"1c11e6a80cbaf52d0abc8c707be99a78",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633237,
+            "county_id":9895095140,
+            "macroregion_id":404227479,
+            "region_id":85684879
+        }
+    ],
+    "wof:id":9895095140,
+    "wof:lastmodified":1795896537,
+    "wof:name":"Sz\u00e9kesfeh\u00e9rv\u00e1ri J\u00e1r\u00e1s",
+    "wof:parent_id":85684879,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-hu",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    18.41349,
+    47.16531,
+    18.41349,
+    47.16531
+],
+  "geometry": {"coordinates":[18.41349,47.16531],"type":"Point"}
+}

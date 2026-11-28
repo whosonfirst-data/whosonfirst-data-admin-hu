@@ -1,0 +1,78 @@
+{
+  "id": 9895095070,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"22.63014,48.00436,22.63014,48.00436",
+    "geom:latitude":48.00436,
+    "geom:longitude":22.63014,
+    "iso:country":"HU",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9644312 (Feh\u00e9rgyarmati J\u00e1r\u00e1s): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9644312"
+        },
+        {
+            "citation":"GeoNames division 9644312 (Feh\u00e9rgyarmati J\u00e1r\u00e1s): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9644312"
+        },
+        {
+            "citation":"GeoNames division 9644312 (Feh\u00e9rgyarmati J\u00e1r\u00e1s): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9644312"
+        },
+        {
+            "citation":"GeoNames division 9644312 (Feh\u00e9rgyarmati J\u00e1r\u00e1s): a level 2 division under GeoNames division 715593 (Szabolcs-Szatm\u00e1r-Bereg).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644312"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Feh\u00e9rgyarmati J\u00e1r\u00e1s"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633237,
+        85684915,
+        102191581,
+        404227483
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9644312
+    },
+    "wof:country":"HU",
+    "wof:geomhash":"11e8c0a6404601a725012c1d43359443",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633237,
+            "county_id":9895095070,
+            "macroregion_id":404227483,
+            "region_id":85684915
+        }
+    ],
+    "wof:id":9895095070,
+    "wof:lastmodified":1795896537,
+    "wof:name":"Feh\u00e9rgyarmati J\u00e1r\u00e1s",
+    "wof:parent_id":85684915,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-hu",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    22.63014,
+    48.00436,
+    22.63014,
+    48.00436
+],
+  "geometry": {"coordinates":[22.63014,48.00436],"type":"Point"}
+}

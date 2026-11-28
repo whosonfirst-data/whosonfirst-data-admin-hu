@@ -1,0 +1,78 @@
+{
+  "id": 9895094987,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"17.26041,47.58403,17.26041,47.58403",
+    "geom:latitude":47.58403,
+    "geom:longitude":17.26041,
+    "iso:country":"HU",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9644149 (Csornai J\u00e1r\u00e1s): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9644149"
+        },
+        {
+            "citation":"GeoNames division 9644149 (Csornai J\u00e1r\u00e1s): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9644149"
+        },
+        {
+            "citation":"GeoNames division 9644149 (Csornai J\u00e1r\u00e1s): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9644149"
+        },
+        {
+            "citation":"GeoNames division 9644149 (Csornai J\u00e1r\u00e1s): a level 2 division under GeoNames division 3051977 (Gy\u0151r-Moson-Sopron megye).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644149"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Csornai J\u00e1r\u00e1s"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633237,
+        85684895,
+        102191581,
+        404227481
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9644149
+    },
+    "wof:country":"HU",
+    "wof:geomhash":"7437c0d6b82aa06955ef81d8535113dd",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633237,
+            "county_id":9895094987,
+            "macroregion_id":404227481,
+            "region_id":85684895
+        }
+    ],
+    "wof:id":9895094987,
+    "wof:lastmodified":1795896537,
+    "wof:name":"Csornai J\u00e1r\u00e1s",
+    "wof:parent_id":85684895,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-hu",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    17.26041,
+    47.58403,
+    17.26041,
+    47.58403
+],
+  "geometry": {"coordinates":[17.26041,47.58403],"type":"Point"}
+}

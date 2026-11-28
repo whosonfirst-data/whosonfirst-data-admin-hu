@@ -1,0 +1,79 @@
+{
+  "id": 9895095170,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"19.17595,47.43333,19.17595,47.43333",
+    "geom:latitude":47.43333,
+    "geom:longitude":19.17595,
+    "gn:population":101738,
+    "iso:country":"HU",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 12059765 (Budapest XVIII.): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/12059765"
+        },
+        {
+            "citation":"GeoNames division 12059765 (Budapest XVIII.): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/12059765"
+        },
+        {
+            "citation":"GeoNames division 12059765 (Budapest XVIII.): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12059765"
+        },
+        {
+            "citation":"GeoNames division 12059765 (Budapest XVIII.): a level 2 division under GeoNames division 3054638 (Budapest).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12059765"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Budapest XVIII."
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633237,
+        85684881,
+        102191581,
+        404227489
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":12059765
+    },
+    "wof:country":"HU",
+    "wof:geomhash":"1f9773522985c4d84f795d56552eecc8",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633237,
+            "county_id":9895095170,
+            "macroregion_id":404227489,
+            "region_id":85684881
+        }
+    ],
+    "wof:id":9895095170,
+    "wof:lastmodified":1795896537,
+    "wof:name":"Budapest XVIII.",
+    "wof:parent_id":85684881,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-hu",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    19.17595,
+    47.43333,
+    19.17595,
+    47.43333
+],
+  "geometry": {"coordinates":[19.17595,47.43333],"type":"Point"}
+}

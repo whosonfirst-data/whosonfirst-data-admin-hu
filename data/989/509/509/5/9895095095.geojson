@@ -1,0 +1,78 @@
+{
+  "id": 9895095095,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"20.09466,48.00589,20.09466,48.00589",
+    "geom:latitude":48.00589,
+    "geom:longitude":20.09466,
+    "iso:country":"HU",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9644339 (P\u00e9terv\u00e1s\u00e1rai J\u00e1r\u00e1s): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9644339"
+        },
+        {
+            "citation":"GeoNames division 9644339 (P\u00e9terv\u00e1s\u00e1rai J\u00e1r\u00e1s): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9644339"
+        },
+        {
+            "citation":"GeoNames division 9644339 (P\u00e9terv\u00e1s\u00e1rai J\u00e1r\u00e1s): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9644339"
+        },
+        {
+            "citation":"GeoNames division 9644339 (P\u00e9terv\u00e1s\u00e1rai J\u00e1r\u00e1s): a level 2 division under GeoNames division 720002 (Heves megye).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644339"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "P\u00e9terv\u00e1s\u00e1rai J\u00e1r\u00e1s"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633237,
+        85684909,
+        102191581,
+        404227477
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9644339
+    },
+    "wof:country":"HU",
+    "wof:geomhash":"5eb63c1b85a18f25b6526da3cbbb3ad6",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633237,
+            "county_id":9895095095,
+            "macroregion_id":404227477,
+            "region_id":85684909
+        }
+    ],
+    "wof:id":9895095095,
+    "wof:lastmodified":1795896537,
+    "wof:name":"P\u00e9terv\u00e1s\u00e1rai J\u00e1r\u00e1s",
+    "wof:parent_id":85684909,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-hu",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    20.09466,
+    48.00589,
+    20.09466,
+    48.00589
+],
+  "geometry": {"coordinates":[20.09466,48.00589],"type":"Point"}
+}

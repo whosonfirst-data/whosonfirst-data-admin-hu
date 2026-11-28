@@ -1,0 +1,78 @@
+{
+  "id": 9895095034,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"19.82256,46.2684,19.82256,46.2684",
+    "geom:latitude":46.2684,
+    "geom:longitude":19.82256,
+    "iso:country":"HU",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9644274 (M\u00f3rahalmi J\u00e1r\u00e1s): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9644274"
+        },
+        {
+            "citation":"GeoNames division 9644274 (M\u00f3rahalmi J\u00e1r\u00e1s): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9644274"
+        },
+        {
+            "citation":"GeoNames division 9644274 (M\u00f3rahalmi J\u00e1r\u00e1s): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9644274"
+        },
+        {
+            "citation":"GeoNames division 9644274 (M\u00f3rahalmi J\u00e1r\u00e1s): a level 2 division under GeoNames division 721589 (Csongr\u00e1d megye).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644274"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "M\u00f3rahalmi J\u00e1r\u00e1s"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633237,
+        85684855,
+        102191581,
+        404227487
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9644274
+    },
+    "wof:country":"HU",
+    "wof:geomhash":"6c8a5cff283fa4b3cc60c59541a9b2f7",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633237,
+            "county_id":9895095034,
+            "macroregion_id":404227487,
+            "region_id":85684855
+        }
+    ],
+    "wof:id":9895095034,
+    "wof:lastmodified":1795896537,
+    "wof:name":"M\u00f3rahalmi J\u00e1r\u00e1s",
+    "wof:parent_id":85684855,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-hu",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    19.82256,
+    46.2684,
+    19.82256,
+    46.2684
+],
+  "geometry": {"coordinates":[19.82256,46.2684],"type":"Point"}
+}

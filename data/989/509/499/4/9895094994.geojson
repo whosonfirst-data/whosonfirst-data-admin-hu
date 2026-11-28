@@ -1,0 +1,78 @@
+{
+  "id": 9895094994,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"16.30362,46.93674,16.30362,46.93674",
+    "geom:latitude":46.93674,
+    "geom:longitude":16.30362,
+    "iso:country":"HU",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9644156 (Szentgotth\u00e1rdi J\u00e1r\u00e1s): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9644156"
+        },
+        {
+            "citation":"GeoNames division 9644156 (Szentgotth\u00e1rdi J\u00e1r\u00e1s): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9644156"
+        },
+        {
+            "citation":"GeoNames division 9644156 (Szentgotth\u00e1rdi J\u00e1r\u00e1s): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9644156"
+        },
+        {
+            "citation":"GeoNames division 9644156 (Szentgotth\u00e1rdi J\u00e1r\u00e1s): a level 2 division under GeoNames division 3043047 (Vas megye).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644156"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Szentgotth\u00e1rdi J\u00e1r\u00e1s"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633237,
+        85684863,
+        102191581,
+        404227481
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9644156
+    },
+    "wof:country":"HU",
+    "wof:geomhash":"de860e94c1ce15b82bb5dac5e6e6db65",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633237,
+            "county_id":9895094994,
+            "macroregion_id":404227481,
+            "region_id":85684863
+        }
+    ],
+    "wof:id":9895094994,
+    "wof:lastmodified":1795896537,
+    "wof:name":"Szentgotth\u00e1rdi J\u00e1r\u00e1s",
+    "wof:parent_id":85684863,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-hu",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    16.30362,
+    46.93674,
+    16.30362,
+    46.93674
+],
+  "geometry": {"coordinates":[16.30362,46.93674],"type":"Point"}
+}

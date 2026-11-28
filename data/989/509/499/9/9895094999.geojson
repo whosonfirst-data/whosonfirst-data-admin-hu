@@ -1,0 +1,78 @@
+{
+  "id": 9895094999,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"16.83,46.8,16.83,46.8",
+    "geom:latitude":46.8,
+    "geom:longitude":16.83,
+    "iso:country":"HU",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9644167 (Zalaegerszegi J\u00e1r\u00e1s): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9644167"
+        },
+        {
+            "citation":"GeoNames division 9644167 (Zalaegerszegi J\u00e1r\u00e1s): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9644167"
+        },
+        {
+            "citation":"GeoNames division 9644167 (Zalaegerszegi J\u00e1r\u00e1s): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9644167"
+        },
+        {
+            "citation":"GeoNames division 9644167 (Zalaegerszegi J\u00e1r\u00e1s): a level 2 division under GeoNames division 3042613 (Zala megye).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644167"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Zalaegerszegi J\u00e1r\u00e1s"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633237,
+        85684849,
+        102191581,
+        404227481
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9644167
+    },
+    "wof:country":"HU",
+    "wof:geomhash":"510b9774043ce75043f34b806779be9d",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633237,
+            "county_id":9895094999,
+            "macroregion_id":404227481,
+            "region_id":85684849
+        }
+    ],
+    "wof:id":9895094999,
+    "wof:lastmodified":1795896537,
+    "wof:name":"Zalaegerszegi J\u00e1r\u00e1s",
+    "wof:parent_id":85684849,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-hu",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    16.83,
+    46.8,
+    16.83,
+    46.8
+],
+  "geometry": {"coordinates":[16.83,46.8],"type":"Point"}
+}

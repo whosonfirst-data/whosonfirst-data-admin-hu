@@ -1,0 +1,78 @@
+{
+  "id": 9895095135,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"17.82157,47.09666,17.82157,47.09666",
+    "geom:latitude":47.09666,
+    "geom:longitude":17.82157,
+    "iso:country":"HU",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9644759 (Veszpr\u00e9mi J\u00e1r\u00e1s): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9644759"
+        },
+        {
+            "citation":"GeoNames division 9644759 (Veszpr\u00e9mi J\u00e1r\u00e1s): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9644759"
+        },
+        {
+            "citation":"GeoNames division 9644759 (Veszpr\u00e9mi J\u00e1r\u00e1s): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9644759"
+        },
+        {
+            "citation":"GeoNames division 9644759 (Veszpr\u00e9mi J\u00e1r\u00e1s): a level 2 division under GeoNames division 3042925 (Veszpr\u00e9m megye).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644759"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Veszpr\u00e9mi J\u00e1r\u00e1s"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633237,
+        85684871,
+        102191581,
+        404227479
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9644759
+    },
+    "wof:country":"HU",
+    "wof:geomhash":"2071e96d426f6576404ed435aebd2db7",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633237,
+            "county_id":9895095135,
+            "macroregion_id":404227479,
+            "region_id":85684871
+        }
+    ],
+    "wof:id":9895095135,
+    "wof:lastmodified":1795896537,
+    "wof:name":"Veszpr\u00e9mi J\u00e1r\u00e1s",
+    "wof:parent_id":85684871,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-hu",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    17.82157,
+    47.09666,
+    17.82157,
+    47.09666
+],
+  "geometry": {"coordinates":[17.82157,47.09666],"type":"Point"}
+}

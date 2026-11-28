@@ -1,0 +1,78 @@
+{
+  "id": 9895095143,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"18.19838,47.34685,18.19838,47.34685",
+    "geom:latitude":47.34685,
+    "geom:longitude":18.19838,
+    "iso:country":"HU",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9644771 (M\u00f3ri J\u00e1r\u00e1s): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9644771"
+        },
+        {
+            "citation":"GeoNames division 9644771 (M\u00f3ri J\u00e1r\u00e1s): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9644771"
+        },
+        {
+            "citation":"GeoNames division 9644771 (M\u00f3ri J\u00e1r\u00e1s): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9644771"
+        },
+        {
+            "citation":"GeoNames division 9644771 (M\u00f3ri J\u00e1r\u00e1s): a level 2 division under GeoNames division 3053028 (Fej\u00e9r megye).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644771"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "M\u00f3ri J\u00e1r\u00e1s"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633237,
+        85684879,
+        102191581,
+        404227479
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9644771
+    },
+    "wof:country":"HU",
+    "wof:geomhash":"46637d4e30c35507a8e59791c707b9ec",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633237,
+            "county_id":9895095143,
+            "macroregion_id":404227479,
+            "region_id":85684879
+        }
+    ],
+    "wof:id":9895095143,
+    "wof:lastmodified":1795896537,
+    "wof:name":"M\u00f3ri J\u00e1r\u00e1s",
+    "wof:parent_id":85684879,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-hu",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    18.19838,
+    47.34685,
+    18.19838,
+    47.34685
+],
+  "geometry": {"coordinates":[18.19838,47.34685],"type":"Point"}
+}

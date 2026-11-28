@@ -1,0 +1,78 @@
+{
+  "id": 9895095167,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"19.17028,47.5154,19.17028,47.5154",
+    "geom:latitude":47.5154,
+    "geom:longitude":19.17028,
+    "iso:country":"HU",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 12059762 (Budapest XVI.): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/12059762"
+        },
+        {
+            "citation":"GeoNames division 12059762 (Budapest XVI.): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/12059762"
+        },
+        {
+            "citation":"GeoNames division 12059762 (Budapest XVI.): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/12059762"
+        },
+        {
+            "citation":"GeoNames division 12059762 (Budapest XVI.): a level 2 division under GeoNames division 3054638 (Budapest).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12059762"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Budapest XVI."
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85633237,
+        85684881,
+        102191581,
+        404227489
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":12059762
+    },
+    "wof:country":"HU",
+    "wof:geomhash":"dd556acfaa3312c0f1824cd959317d9e",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191581,
+            "country_id":85633237,
+            "county_id":9895095167,
+            "macroregion_id":404227489,
+            "region_id":85684881
+        }
+    ],
+    "wof:id":9895095167,
+    "wof:lastmodified":1795896537,
+    "wof:name":"Budapest XVI.",
+    "wof:parent_id":85684881,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-hu",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    19.17028,
+    47.5154,
+    19.17028,
+    47.5154
+],
+  "geometry": {"coordinates":[19.17028,47.5154],"type":"Point"}
+}
