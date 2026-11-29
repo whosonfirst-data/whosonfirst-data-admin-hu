@@ -9,6 +9,19 @@
     "geom:bbox":"22.35859,48.17981,22.35859,48.17981",
     "geom:latitude":48.17981,
     "geom:longitude":22.35859,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"159",
+    "gn:asciiname":"Vasarosnamenyi Jaras",
+    "gn:country_code":"HU",
+    "gn:dem":103,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9644311,
+    "gn:latitude":48.17981,
+    "gn:longitude":22.35859,
+    "gn:modification_date":"2019-06-10",
+    "gn:name":"V\u00e1s\u00e1rosnam\u00e9nyi J\u00e1r\u00e1s",
+    "gn:timezone":"Europe/Budapest",
     "iso:country":"HU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 9644311 (V\u00e1s\u00e1rosnam\u00e9nyi J\u00e1r\u00e1s): a level 2 division under GeoNames division 715593 (Szabolcs-Szatm\u00e1r-Bereg).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644311"
+        },
+        {
+            "citation":"GeoNames row 9644311: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9644311"
         }
     ],
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895095069,
-    "wof:lastmodified":1795896537,
+    "wof:lastmodified":1795932584,
     "wof:name":"V\u00e1s\u00e1rosnam\u00e9nyi J\u00e1r\u00e1s",
     "wof:parent_id":85684915,
     "wof:placetype":"county",

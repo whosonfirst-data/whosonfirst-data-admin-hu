@@ -9,7 +9,20 @@
     "geom:bbox":"18.48449,45.98075,18.48449,45.98075",
     "geom:latitude":45.98075,
     "geom:longitude":18.48449,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"024",
+    "gn:asciiname":"Bolyi Jaras",
+    "gn:country_code":"HU",
+    "gn:dem":142,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9644192,
+    "gn:latitude":45.98075,
+    "gn:longitude":18.48449,
+    "gn:modification_date":"2022-12-19",
+    "gn:name":"B\u00f3lyi J\u00e1r\u00e1s",
     "gn:population":3819,
+    "gn:timezone":"Europe/Budapest",
     "iso:country":"HU",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 9644192 (B\u00f3lyi J\u00e1r\u00e1s): a level 2 division under GeoNames division 3055399 (Baranya county).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644192"
+        },
+        {
+            "citation":"GeoNames row 9644192: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9644192"
         }
     ],
@@ -60,7 +78,7 @@
         }
     ],
     "wof:id":9895095016,
-    "wof:lastmodified":1795896537,
+    "wof:lastmodified":1795932584,
     "wof:name":"B\u00f3lyi J\u00e1r\u00e1s",
     "wof:parent_id":85684839,
     "wof:placetype":"county",

@@ -9,6 +9,19 @@
     "geom:bbox":"16.93299,47.23868,16.93299,47.23868",
     "geom:latitude":47.23868,
     "geom:longitude":16.93299,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"179",
+    "gn:asciiname":"Sarvari Jaras",
+    "gn:country_code":"HU",
+    "gn:dem":162,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9644159,
+    "gn:latitude":47.23868,
+    "gn:longitude":16.93299,
+    "gn:modification_date":"2022-12-20",
+    "gn:name":"S\u00e1rv\u00e1ri J\u00e1r\u00e1s",
+    "gn:timezone":"Europe/Budapest",
     "iso:country":"HU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 9644159 (S\u00e1rv\u00e1ri J\u00e1r\u00e1s): a level 2 division under GeoNames division 3043047 (Vas megye).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644159"
+        },
+        {
+            "citation":"GeoNames row 9644159: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9644159"
         }
     ],
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895094997,
-    "wof:lastmodified":1795896537,
+    "wof:lastmodified":1795932584,
     "wof:name":"S\u00e1rv\u00e1ri J\u00e1r\u00e1s",
     "wof:parent_id":85684863,
     "wof:placetype":"county",

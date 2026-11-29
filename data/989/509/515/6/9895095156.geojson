@@ -9,6 +9,19 @@
     "geom:bbox":"20.84218,47.28583,20.84218,47.28583",
     "geom:latitude":47.28583,
     "geom:longitude":20.84218,
+    "gn:admin1_code":"20",
+    "gn:admin2_code":"163",
+    "gn:asciiname":"Karcagi Jaras",
+    "gn:country_code":"HU",
+    "gn:dem":82,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9644785,
+    "gn:latitude":47.28583,
+    "gn:longitude":20.84218,
+    "gn:modification_date":"2022-12-20",
+    "gn:name":"Karcagi J\u00e1r\u00e1s",
+    "gn:timezone":"Europe/Budapest",
     "iso:country":"HU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 9644785 (Karcagi J\u00e1r\u00e1s): a level 2 division under GeoNames division 719637 (J\u00e1sz-Nagykun-Szolnok).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644785"
+        },
+        {
+            "citation":"GeoNames row 9644785: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9644785"
         }
     ],
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895095156,
-    "wof:lastmodified":1795896537,
+    "wof:lastmodified":1795932584,
     "wof:name":"Karcagi J\u00e1r\u00e1s",
     "wof:parent_id":85684891,
     "wof:placetype":"county",

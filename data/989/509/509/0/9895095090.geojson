@@ -9,6 +9,19 @@
     "geom:bbox":"20.37383,47.92961,20.37383,47.92961",
     "geom:latitude":47.92961,
     "geom:longitude":20.37383,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"104",
+    "gn:asciiname":"Egri jaras",
+    "gn:country_code":"HU",
+    "gn:dem":186,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9644334,
+    "gn:latitude":47.92961,
+    "gn:longitude":20.37383,
+    "gn:modification_date":"2022-12-19",
+    "gn:name":"Egri j\u00e1r\u00e1s",
+    "gn:timezone":"Europe/Budapest",
     "iso:country":"HU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 9644334 (Egri j\u00e1r\u00e1s): a level 2 division under GeoNames division 720002 (Heves megye).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644334"
+        },
+        {
+            "citation":"GeoNames row 9644334: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9644334"
         }
     ],
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895095090,
-    "wof:lastmodified":1795896537,
+    "wof:lastmodified":1795932584,
     "wof:name":"Egri j\u00e1r\u00e1s",
     "wof:parent_id":85684909,
     "wof:placetype":"county",

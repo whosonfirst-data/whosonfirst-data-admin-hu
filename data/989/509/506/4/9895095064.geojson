@@ -9,6 +9,19 @@
     "geom:bbox":"22.31892,47.92961,22.31892,47.92961",
     "geom:latitude":47.92961,
     "geom:longitude":22.31892,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"154",
+    "gn:asciiname":"Mateszalkai Jaras",
+    "gn:country_code":"HU",
+    "gn:dem":127,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9644306,
+    "gn:latitude":47.92961,
+    "gn:longitude":22.31892,
+    "gn:modification_date":"2022-12-20",
+    "gn:name":"M\u00e1t\u00e9szalkai J\u00e1r\u00e1s",
+    "gn:timezone":"Europe/Budapest",
     "iso:country":"HU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 9644306 (M\u00e1t\u00e9szalkai J\u00e1r\u00e1s): a level 2 division under GeoNames division 715593 (Szabolcs-Szatm\u00e1r-Bereg).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644306"
+        },
+        {
+            "citation":"GeoNames row 9644306: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9644306"
         }
     ],
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895095064,
-    "wof:lastmodified":1795896537,
+    "wof:lastmodified":1795932584,
     "wof:name":"M\u00e1t\u00e9szalkai J\u00e1r\u00e1s",
     "wof:parent_id":85684915,
     "wof:placetype":"county",

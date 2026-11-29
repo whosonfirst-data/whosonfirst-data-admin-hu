@@ -9,6 +9,19 @@
     "geom:bbox":"20.63707,46.82891,20.63707,46.82891",
     "geom:latitude":46.82891,
     "geom:longitude":20.63707,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"052",
+    "gn:asciiname":"Szarvasi Jaras",
+    "gn:country_code":"HU",
+    "gn:dem":79,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9644286,
+    "gn:latitude":46.82891,
+    "gn:longitude":20.63707,
+    "gn:modification_date":"2022-12-21",
+    "gn:name":"Szarvasi J\u00e1r\u00e1s",
+    "gn:timezone":"Europe/Budapest",
     "iso:country":"HU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 9644286 (Szarvasi J\u00e1r\u00e1s): a level 2 division under GeoNames division 722433 (Bekes County).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644286"
+        },
+        {
+            "citation":"GeoNames row 9644286: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9644286"
         }
     ],
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895095046,
-    "wof:lastmodified":1795896537,
+    "wof:lastmodified":1795932584,
     "wof:name":"Szarvasi J\u00e1r\u00e1s",
     "wof:parent_id":85684875,
     "wof:placetype":"county",

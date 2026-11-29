@@ -9,6 +9,19 @@
     "geom:bbox":"22.63014,48.00436,22.63014,48.00436",
     "geom:latitude":48.00436,
     "geom:longitude":22.63014,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"150",
+    "gn:asciiname":"Fehergyarmati Jaras",
+    "gn:country_code":"HU",
+    "gn:dem":110,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9644312,
+    "gn:latitude":48.00436,
+    "gn:longitude":22.63014,
+    "gn:modification_date":"2022-12-20",
+    "gn:name":"Feh\u00e9rgyarmati J\u00e1r\u00e1s",
+    "gn:timezone":"Europe/Budapest",
     "iso:country":"HU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 9644312 (Feh\u00e9rgyarmati J\u00e1r\u00e1s): a level 2 division under GeoNames division 715593 (Szabolcs-Szatm\u00e1r-Bereg).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644312"
+        },
+        {
+            "citation":"GeoNames row 9644312: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9644312"
         }
     ],
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895095070,
-    "wof:lastmodified":1795896537,
+    "wof:lastmodified":1795932584,
     "wof:name":"Feh\u00e9rgyarmati J\u00e1r\u00e1s",
     "wof:parent_id":85684915,
     "wof:placetype":"county",

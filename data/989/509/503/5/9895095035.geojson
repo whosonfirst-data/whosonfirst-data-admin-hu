@@ -9,7 +9,20 @@
     "geom:bbox":"20.13758,46.29536,20.13758,46.29536",
     "geom:latitude":46.29536,
     "geom:longitude":20.13758,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"075",
+    "gn:asciiname":"Szegedi Jaras",
+    "gn:country_code":"HU",
+    "gn:dem":74,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9644275,
+    "gn:latitude":46.29536,
+    "gn:longitude":20.13758,
+    "gn:modification_date":"2025-01-23",
+    "gn:name":"Szegedi J\u00e1r\u00e1s",
     "gn:population":197615,
+    "gn:timezone":"Europe/Budapest",
     "iso:country":"HU",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 9644275 (Szegedi J\u00e1r\u00e1s): a level 2 division under GeoNames division 721589 (Csongr\u00e1d megye).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644275"
+        },
+        {
+            "citation":"GeoNames row 9644275: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9644275"
         }
     ],
@@ -60,7 +78,7 @@
         }
     ],
     "wof:id":9895095035,
-    "wof:lastmodified":1795896537,
+    "wof:lastmodified":1795932584,
     "wof:name":"Szegedi J\u00e1r\u00e1s",
     "wof:parent_id":85684855,
     "wof:placetype":"county",

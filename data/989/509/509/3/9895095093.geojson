@@ -9,6 +9,19 @@
     "geom:bbox":"19.72852,47.69468,19.72852,47.69468",
     "geom:latitude":47.69468,
     "geom:longitude":19.72852,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"107",
+    "gn:asciiname":"Hatvani Jaras",
+    "gn:country_code":"HU",
+    "gn:dem":143,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9644337,
+    "gn:latitude":47.69468,
+    "gn:longitude":19.72852,
+    "gn:modification_date":"2022-12-19",
+    "gn:name":"Hatvani J\u00e1r\u00e1s",
+    "gn:timezone":"Europe/Budapest",
     "iso:country":"HU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 9644337 (Hatvani J\u00e1r\u00e1s): a level 2 division under GeoNames division 720002 (Heves megye).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644337"
+        },
+        {
+            "citation":"GeoNames row 9644337: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9644337"
         }
     ],
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895095093,
-    "wof:lastmodified":1795896537,
+    "wof:lastmodified":1795932584,
     "wof:name":"Hatvani J\u00e1r\u00e1s",
     "wof:parent_id":85684909,
     "wof:placetype":"county",

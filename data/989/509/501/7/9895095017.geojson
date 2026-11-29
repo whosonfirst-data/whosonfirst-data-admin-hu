@@ -9,6 +9,19 @@
     "geom:bbox":"18.45456,46.16782,18.45456,46.16782",
     "geom:latitude":46.16782,
     "geom:longitude":18.45456,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"029",
+    "gn:asciiname":"Pecsvaradi Jaras",
+    "gn:country_code":"HU",
+    "gn:dem":253,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9644193,
+    "gn:latitude":46.16782,
+    "gn:longitude":18.45456,
+    "gn:modification_date":"2019-06-10",
+    "gn:name":"P\u00e9csv\u00e1radi J\u00e1r\u00e1s",
+    "gn:timezone":"Europe/Budapest",
     "iso:country":"HU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 9644193 (P\u00e9csv\u00e1radi J\u00e1r\u00e1s): a level 2 division under GeoNames division 3055399 (Baranya county).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644193"
+        },
+        {
+            "citation":"GeoNames row 9644193: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9644193"
         }
     ],
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895095017,
-    "wof:lastmodified":1795896537,
+    "wof:lastmodified":1795932584,
     "wof:name":"P\u00e9csv\u00e1radi J\u00e1r\u00e1s",
     "wof:parent_id":85684839,
     "wof:placetype":"county",

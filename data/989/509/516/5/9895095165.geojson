@@ -9,7 +9,20 @@
     "geom:bbox":"19.03605,47.475,19.03605,47.475",
     "geom:latitude":47.475,
     "geom:longitude":19.03605,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"011",
+    "gn:asciiname":"Budapest XI.",
+    "gn:country_code":"HU",
+    "gn:dem":109,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":12059760,
+    "gn:latitude":47.475,
+    "gn:longitude":19.03605,
+    "gn:modification_date":"2020-03-16",
+    "gn:name":"Budapest XI.",
     "gn:population":151812,
+    "gn:timezone":"Europe/Budapest",
     "iso:country":"HU",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 12059760 (Budapest XI.): a level 2 division under GeoNames division 3054638 (Budapest).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12059760"
+        },
+        {
+            "citation":"GeoNames row 12059760: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/12059760"
         }
     ],
@@ -60,7 +78,7 @@
         }
     ],
     "wof:id":9895095165,
-    "wof:lastmodified":1795896537,
+    "wof:lastmodified":1795932584,
     "wof:name":"Budapest XI.",
     "wof:parent_id":85684881,
     "wof:placetype":"county",

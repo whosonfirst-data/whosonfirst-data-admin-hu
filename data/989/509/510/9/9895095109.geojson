@@ -9,6 +9,19 @@
     "geom:bbox":"19.39595,47.55127,19.39595,47.55127",
     "geom:latitude":47.55127,
     "geom:longitude":19.39595,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"128",
+    "gn:asciiname":"Goedoelloi Jaras",
+    "gn:country_code":"HU",
+    "gn:dem":198,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9644354,
+    "gn:latitude":47.55127,
+    "gn:longitude":19.39595,
+    "gn:modification_date":"2022-12-20",
+    "gn:name":"G\u00f6d\u00f6ll\u0151i J\u00e1r\u00e1s",
+    "gn:timezone":"Europe/Budapest",
     "iso:country":"HU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 9644354 (G\u00f6d\u00f6ll\u0151i J\u00e1r\u00e1s): a level 2 division under GeoNames division 3046431 (Pest megye).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644354"
+        },
+        {
+            "citation":"GeoNames row 9644354: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9644354"
         }
     ],
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895095109,
-    "wof:lastmodified":1795896537,
+    "wof:lastmodified":1795932584,
     "wof:name":"G\u00f6d\u00f6ll\u0151i J\u00e1r\u00e1s",
     "wof:parent_id":85684899,
     "wof:placetype":"county",

@@ -9,6 +9,19 @@
     "geom:bbox":"17.81335,47.45571,17.81335,47.45571",
     "geom:latitude":47.45571,
     "geom:longitude":17.81335,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"090",
+    "gn:asciiname":"Pannonhalmi Jaras",
+    "gn:country_code":"HU",
+    "gn:dem":173,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9644153,
+    "gn:latitude":47.45571,
+    "gn:longitude":17.81335,
+    "gn:modification_date":"2019-06-10",
+    "gn:name":"Pannonhalmi J\u00e1r\u00e1s",
+    "gn:timezone":"Europe/Budapest",
     "iso:country":"HU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 9644153 (Pannonhalmi J\u00e1r\u00e1s): a level 2 division under GeoNames division 3051977 (Gy\u0151r-Moson-Sopron megye).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644153"
+        },
+        {
+            "citation":"GeoNames row 9644153: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9644153"
         }
     ],
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895094991,
-    "wof:lastmodified":1795896537,
+    "wof:lastmodified":1795932584,
     "wof:name":"Pannonhalmi J\u00e1r\u00e1s",
     "wof:parent_id":85684895,
     "wof:placetype":"county",

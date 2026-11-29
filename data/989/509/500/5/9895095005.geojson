@@ -9,7 +9,20 @@
     "geom:bbox":"17.47434,46.03687,17.47434,46.03687",
     "geom:latitude":46.03687,
     "geom:longitude":17.47434,
+    "gn:admin1_code":"17",
+    "gn:admin2_code":"140",
+    "gn:asciiname":"Barcsi Jaras",
+    "gn:country_code":"HU",
+    "gn:dem":141,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9644177,
+    "gn:latitude":46.03687,
+    "gn:longitude":17.47434,
+    "gn:modification_date":"2022-12-20",
+    "gn:name":"Barcsi J\u00e1r\u00e1s",
     "gn:population":10667,
+    "gn:timezone":"Europe/Budapest",
     "iso:country":"HU",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 9644177 (Barcsi J\u00e1r\u00e1s): a level 2 division under GeoNames division 3045226 (Somogy megye).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644177"
+        },
+        {
+            "citation":"GeoNames row 9644177: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9644177"
         }
     ],
@@ -60,7 +78,7 @@
         }
     ],
     "wof:id":9895095005,
-    "wof:lastmodified":1795896537,
+    "wof:lastmodified":1795932584,
     "wof:name":"Barcsi J\u00e1r\u00e1s",
     "wof:parent_id":85684845,
     "wof:placetype":"county",

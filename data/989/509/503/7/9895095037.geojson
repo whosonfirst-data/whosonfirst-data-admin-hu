@@ -9,6 +9,19 @@
     "geom:bbox":"19.99568,46.48835,19.99568,46.48835",
     "geom:latitude":46.48835,
     "geom:longitude":19.99568,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"072",
+    "gn:asciiname":"Kisteleki Jaras",
+    "gn:country_code":"HU",
+    "gn:dem":84,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9644277,
+    "gn:latitude":46.48835,
+    "gn:longitude":19.99568,
+    "gn:modification_date":"2022-12-19",
+    "gn:name":"Kisteleki J\u00e1r\u00e1s",
+    "gn:timezone":"Europe/Budapest",
     "iso:country":"HU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 9644277 (Kisteleki J\u00e1r\u00e1s): a level 2 division under GeoNames division 721589 (Csongr\u00e1d megye).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644277"
+        },
+        {
+            "citation":"GeoNames row 9644277: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9644277"
         }
     ],
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895095037,
-    "wof:lastmodified":1795896537,
+    "wof:lastmodified":1795932584,
     "wof:name":"Kisteleki J\u00e1r\u00e1s",
     "wof:parent_id":85684855,
     "wof:placetype":"county",

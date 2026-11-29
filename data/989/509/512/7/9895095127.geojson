@@ -9,6 +9,19 @@
     "geom:bbox":"17.88412,47.28583,17.88412,47.28583",
     "geom:latitude":47.28583,
     "geom:longitude":17.88412,
+    "gn:admin1_code":"23",
+    "gn:admin2_code":"192",
+    "gn:asciiname":"Zirci Jaras",
+    "gn:country_code":"HU",
+    "gn:dem":417,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9644751,
+    "gn:latitude":47.28583,
+    "gn:longitude":17.88412,
+    "gn:modification_date":"2019-06-10",
+    "gn:name":"Zirci J\u00e1r\u00e1s",
+    "gn:timezone":"Europe/Budapest",
     "iso:country":"HU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 9644751 (Zirci J\u00e1r\u00e1s): a level 2 division under GeoNames division 3042925 (Veszpr\u00e9m megye).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644751"
+        },
+        {
+            "citation":"GeoNames row 9644751: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9644751"
         }
     ],
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895095127,
-    "wof:lastmodified":1795896537,
+    "wof:lastmodified":1795932584,
     "wof:name":"Zirci J\u00e1r\u00e1s",
     "wof:parent_id":85684871,
     "wof:placetype":"county",

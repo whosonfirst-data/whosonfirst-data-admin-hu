@@ -9,6 +9,19 @@
     "geom:bbox":"21.69344,48.12794,21.69344,48.12794",
     "geom:latitude":48.12794,
     "geom:longitude":21.69344,
+    "gn:admin1_code":"18",
+    "gn:admin2_code":"151",
+    "gn:asciiname":"Ibranyi Jaras",
+    "gn:country_code":"HU",
+    "gn:dem":94,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9644314,
+    "gn:latitude":48.12794,
+    "gn:longitude":21.69344,
+    "gn:modification_date":"2022-12-20",
+    "gn:name":"Ibr\u00e1nyi J\u00e1r\u00e1s",
+    "gn:timezone":"Europe/Budapest",
     "iso:country":"HU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 9644314 (Ibr\u00e1nyi J\u00e1r\u00e1s): a level 2 division under GeoNames division 715593 (Szabolcs-Szatm\u00e1r-Bereg).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644314"
+        },
+        {
+            "citation":"GeoNames row 9644314: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9644314"
         }
     ],
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895095072,
-    "wof:lastmodified":1795896537,
+    "wof:lastmodified":1795932584,
     "wof:name":"Ibr\u00e1nyi J\u00e1r\u00e1s",
     "wof:parent_id":85684915,
     "wof:placetype":"county",

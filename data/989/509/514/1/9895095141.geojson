@@ -9,6 +9,19 @@
     "geom:bbox":"18.60723,46.84036,18.60723,46.84036",
     "geom:latitude":46.84036,
     "geom:longitude":18.60723,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"084",
+    "gn:asciiname":"Sarbogardi Jaras",
+    "gn:country_code":"HU",
+    "gn:dem":108,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9644768,
+    "gn:latitude":46.84036,
+    "gn:longitude":18.60723,
+    "gn:modification_date":"2022-12-20",
+    "gn:name":"S\u00e1rbog\u00e1rdi J\u00e1r\u00e1s",
+    "gn:timezone":"Europe/Budapest",
     "iso:country":"HU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 9644768 (S\u00e1rbog\u00e1rdi J\u00e1r\u00e1s): a level 2 division under GeoNames division 3053028 (Fej\u00e9r megye).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644768"
+        },
+        {
+            "citation":"GeoNames row 9644768: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9644768"
         }
     ],
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895095141,
-    "wof:lastmodified":1795896537,
+    "wof:lastmodified":1795932584,
     "wof:name":"S\u00e1rbog\u00e1rdi J\u00e1r\u00e1s",
     "wof:parent_id":85684879,
     "wof:placetype":"county",

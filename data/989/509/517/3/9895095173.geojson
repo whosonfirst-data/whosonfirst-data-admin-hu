@@ -9,7 +9,20 @@
     "geom:bbox":"19.07098,47.41667,19.07098,47.41667",
     "geom:latitude":47.41667,
     "geom:longitude":19.07098,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"021",
+    "gn:asciiname":"Budapest XXI.",
+    "gn:country_code":"HU",
+    "gn:dem":100,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":12059768,
+    "gn:latitude":47.41667,
+    "gn:longitude":19.07098,
+    "gn:modification_date":"2020-03-16",
+    "gn:name":"Budapest XXI.",
     "gn:population":76911,
+    "gn:timezone":"Europe/Budapest",
     "iso:country":"HU",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"GeoNames division 12059768 (Budapest XXI.): a level 2 division under GeoNames division 3054638 (Budapest).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12059768"
+        },
+        {
+            "citation":"GeoNames row 12059768: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/12059768"
         }
     ],
@@ -60,7 +78,7 @@
         }
     ],
     "wof:id":9895095173,
-    "wof:lastmodified":1795896537,
+    "wof:lastmodified":1795932584,
     "wof:name":"Budapest XXI.",
     "wof:parent_id":85684881,
     "wof:placetype":"county",

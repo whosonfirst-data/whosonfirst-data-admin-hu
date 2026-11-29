@@ -9,6 +9,19 @@
     "geom:bbox":"16.30362,46.93674,16.30362,46.93674",
     "geom:latitude":46.93674,
     "geom:longitude":16.30362,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"180",
+    "gn:asciiname":"Szentgotthardi Jaras",
+    "gn:country_code":"HU",
+    "gn:dem":290,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9644156,
+    "gn:latitude":46.93674,
+    "gn:longitude":16.30362,
+    "gn:modification_date":"2022-12-20",
+    "gn:name":"Szentgotth\u00e1rdi J\u00e1r\u00e1s",
+    "gn:timezone":"Europe/Budapest",
     "iso:country":"HU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 9644156 (Szentgotth\u00e1rdi J\u00e1r\u00e1s): a level 2 division under GeoNames division 3043047 (Vas megye).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644156"
+        },
+        {
+            "citation":"GeoNames row 9644156: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9644156"
         }
     ],
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895094994,
-    "wof:lastmodified":1795896537,
+    "wof:lastmodified":1795932584,
     "wof:name":"Szentgotth\u00e1rdi J\u00e1r\u00e1s",
     "wof:parent_id":85684863,
     "wof:placetype":"county",

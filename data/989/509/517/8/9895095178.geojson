@@ -9,6 +9,19 @@
     "geom:bbox":"19.06976,47.5186,19.06976,47.5186",
     "geom:latitude":47.5186,
     "geom:longitude":19.06976,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"013",
+    "gn:asciiname":"Budapest XIII.",
+    "gn:country_code":"HU",
+    "gn:dem":105,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":12059773,
+    "gn:latitude":47.5186,
+    "gn:longitude":19.06976,
+    "gn:modification_date":"2020-12-31",
+    "gn:name":"Budapest XIII.",
+    "gn:timezone":"Europe/Budapest",
     "iso:country":"HU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 12059773 (Budapest XIII.): a level 2 division under GeoNames division 3054638 (Budapest).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12059773"
+        },
+        {
+            "citation":"GeoNames row 12059773: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/12059773"
         }
     ],
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895095178,
-    "wof:lastmodified":1795896537,
+    "wof:lastmodified":1795932584,
     "wof:name":"Budapest XIII.",
     "wof:parent_id":85684881,
     "wof:placetype":"county",

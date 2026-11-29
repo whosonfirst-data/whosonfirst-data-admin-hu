@@ -9,6 +9,19 @@
     "geom:bbox":"21.66869,47.52706,21.66869,47.52706",
     "geom:latitude":47.52706,
     "geom:longitude":21.66869,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"095",
+    "gn:asciiname":"Debreceni Jaras",
+    "gn:country_code":"HU",
+    "gn:dem":119,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9644292,
+    "gn:latitude":47.52706,
+    "gn:longitude":21.66869,
+    "gn:modification_date":"2022-12-20",
+    "gn:name":"Debreceni J\u00e1r\u00e1s",
+    "gn:timezone":"Europe/Budapest",
     "iso:country":"HU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 9644292 (Debreceni J\u00e1r\u00e1s): a level 2 division under GeoNames division 720293 (Hajd\u00fa-Bihar).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644292"
+        },
+        {
+            "citation":"GeoNames row 9644292: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9644292"
         }
     ],
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895095051,
-    "wof:lastmodified":1795896537,
+    "wof:lastmodified":1795932584,
     "wof:name":"Debreceni J\u00e1r\u00e1s",
     "wof:parent_id":85684903,
     "wof:placetype":"county",

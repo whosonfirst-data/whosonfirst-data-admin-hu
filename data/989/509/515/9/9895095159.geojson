@@ -9,6 +9,19 @@
     "geom:bbox":"19.02218,47.51722,19.02218,47.51722",
     "geom:latitude":47.51722,
     "geom:longitude":19.02218,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"002",
+    "gn:asciiname":"Budapest II.",
+    "gn:country_code":"HU",
+    "gn:dem":183,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":12059754,
+    "gn:latitude":47.51722,
+    "gn:longitude":19.02218,
+    "gn:modification_date":"2020-12-31",
+    "gn:name":"Budapest II.",
+    "gn:timezone":"Europe/Budapest",
     "iso:country":"HU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 12059754 (Budapest II.): a level 2 division under GeoNames division 3054638 (Budapest).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12059754"
+        },
+        {
+            "citation":"GeoNames row 12059754: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/12059754"
         }
     ],
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895095159,
-    "wof:lastmodified":1795896537,
+    "wof:lastmodified":1795932584,
     "wof:name":"Budapest II.",
     "wof:parent_id":85684881,
     "wof:placetype":"county",

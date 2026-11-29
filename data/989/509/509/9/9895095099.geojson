@@ -9,6 +9,19 @@
     "geom:bbox":"19.16101,47.91741,19.16101,47.91741",
     "geom:latitude":47.91741,
     "geom:longitude":19.16101,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"119",
+    "gn:asciiname":"Retsagi Jaras",
+    "gn:country_code":"HU",
+    "gn:dem":215,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9644344,
+    "gn:latitude":47.91741,
+    "gn:longitude":19.16101,
+    "gn:modification_date":"2022-12-19",
+    "gn:name":"R\u00e9ts\u00e1gi J\u00e1r\u00e1s",
+    "gn:timezone":"Europe/Budapest",
     "iso:country":"HU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 9644344 (R\u00e9ts\u00e1gi J\u00e1r\u00e1s): a level 2 division under GeoNames division 3047348 (N\u00f3gr\u00e1d megye).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644344"
+        },
+        {
+            "citation":"GeoNames row 9644344: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9644344"
         }
     ],
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895095099,
-    "wof:lastmodified":1795896537,
+    "wof:lastmodified":1795932584,
     "wof:name":"R\u00e9ts\u00e1gi J\u00e1r\u00e1s",
     "wof:parent_id":85684913,
     "wof:placetype":"county",

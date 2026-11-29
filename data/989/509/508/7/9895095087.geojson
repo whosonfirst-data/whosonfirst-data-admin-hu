@@ -9,6 +9,19 @@
     "geom:bbox":"20.99321,47.92656,20.99321,47.92656",
     "geom:latitude":47.92656,
     "geom:longitude":20.99321,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"068",
+    "gn:asciiname":"Tiszaujvarosi Jaras",
+    "gn:country_code":"HU",
+    "gn:dem":91,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9644331,
+    "gn:latitude":47.92656,
+    "gn:longitude":20.99321,
+    "gn:modification_date":"2019-06-10",
+    "gn:name":"Tisza\u00fajv\u00e1rosi J\u00e1r\u00e1s",
+    "gn:timezone":"Europe/Budapest",
     "iso:country":"HU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 9644331 (Tisza\u00fajv\u00e1rosi J\u00e1r\u00e1s): a level 2 division under GeoNames division 722064 (Borsod-Abauj Zemplen county).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644331"
+        },
+        {
+            "citation":"GeoNames row 9644331: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9644331"
         }
     ],
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895095087,
-    "wof:lastmodified":1795896537,
+    "wof:lastmodified":1795932584,
     "wof:name":"Tisza\u00fajv\u00e1rosi J\u00e1r\u00e1s",
     "wof:parent_id":85684919,
     "wof:placetype":"county",

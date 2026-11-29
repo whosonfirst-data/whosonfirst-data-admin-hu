@@ -9,6 +9,19 @@
     "geom:bbox":"20.77506,48.40864,20.77506,48.40864",
     "geom:latitude":48.40864,
     "geom:longitude":20.77506,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"055",
+    "gn:asciiname":"Edelenyi Jaras",
+    "gn:country_code":"HU",
+    "gn:dem":199,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9644317,
+    "gn:latitude":48.40864,
+    "gn:longitude":20.77506,
+    "gn:modification_date":"2019-06-10",
+    "gn:name":"Edel\u00e9nyi J\u00e1r\u00e1s",
+    "gn:timezone":"Europe/Budapest",
     "iso:country":"HU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 9644317 (Edel\u00e9nyi J\u00e1r\u00e1s): a level 2 division under GeoNames division 722064 (Borsod-Abauj Zemplen county).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644317"
+        },
+        {
+            "citation":"GeoNames row 9644317: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9644317"
         }
     ],
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895095074,
-    "wof:lastmodified":1795896537,
+    "wof:lastmodified":1795932584,
     "wof:name":"Edel\u00e9nyi J\u00e1r\u00e1s",
     "wof:parent_id":85684919,
     "wof:placetype":"county",

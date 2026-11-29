@@ -9,6 +9,19 @@
     "geom:bbox":"17.04433,46.51873,17.04433,46.51873",
     "geom:latitude":46.51873,
     "geom:longitude":17.04433,
+    "gn:admin1_code":"24",
+    "gn:admin2_code":"196",
+    "gn:asciiname":"Nagykanizsai Jaras",
+    "gn:country_code":"HU",
+    "gn:dem":235,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9644172,
+    "gn:latitude":46.51873,
+    "gn:longitude":17.04433,
+    "gn:modification_date":"2022-12-20",
+    "gn:name":"Nagykanizsai J\u00e1r\u00e1s",
+    "gn:timezone":"Europe/Budapest",
     "iso:country":"HU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 9644172 (Nagykanizsai J\u00e1r\u00e1s): a level 2 division under GeoNames division 3042613 (Zala megye).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644172"
+        },
+        {
+            "citation":"GeoNames row 9644172: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9644172"
         }
     ],
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895095004,
-    "wof:lastmodified":1795896537,
+    "wof:lastmodified":1795932584,
     "wof:name":"Nagykanizsai J\u00e1r\u00e1s",
     "wof:parent_id":85684849,
     "wof:placetype":"county",

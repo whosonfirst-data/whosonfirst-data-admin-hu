@@ -9,6 +9,19 @@
     "geom:bbox":"20.42875,47.72671,20.42875,47.72671",
     "geom:latitude":47.72671,
     "geom:longitude":20.42875,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"105",
+    "gn:asciiname":"Fuezesabonyi jaras",
+    "gn:country_code":"HU",
+    "gn:dem":107,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9644335,
+    "gn:latitude":47.72671,
+    "gn:longitude":20.42875,
+    "gn:modification_date":"2020-10-13",
+    "gn:name":"F\u00fczesabonyi j\u00e1r\u00e1s",
+    "gn:timezone":"Europe/Budapest",
     "iso:country":"HU",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"GeoNames division 9644335 (F\u00fczesabonyi j\u00e1r\u00e1s): a level 2 division under GeoNames division 720002 (Heves megye).",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9644335"
+        },
+        {
+            "citation":"GeoNames row 9644335: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/9644335"
         }
     ],
@@ -59,7 +77,7 @@
         }
     ],
     "wof:id":9895095091,
-    "wof:lastmodified":1795896537,
+    "wof:lastmodified":1795932584,
     "wof:name":"F\u00fczesabonyi j\u00e1r\u00e1s",
     "wof:parent_id":85684909,
     "wof:placetype":"county",
